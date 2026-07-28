@@ -1,0 +1,222 @@
+[MQTT] Building with MQTT credentials... 
+Executing action: clean
+Build directory 'C:\Users\33179\Desktop\mqtt_tcp_build\build' not found. Nothing to clean.
+Done
+Adding "set-target"'s dependency "fullclean" to list of commands with default set of options.
+Executing action: fullclean
+Build directory 'C:\Users\33179\Desktop\mqtt_tcp_build\build' not found. Nothing to clean.
+Executing action: set-target
+Set Target to: esp32p4, new sdkconfig will be created.
+Running cmake in directory C:\Users\33179\Desktop\mqtt_tcp_build\build
+Executing "cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=D:\Espressif1\python_env\idf5.3_py3.13_env\Scripts\python.exe -DESP_PLATFORM=1 -DIDF_TARGET=esp32p4 -DCCACHE_ENABLE=0 C:\Users\33179\Desktop\mqtt_tcp_build"...
+-- Could NOT find Git (missing: GIT_EXECUTABLE) 
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+CMake Warning at D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/git_submodules.cmake:4 (message):
+  Git executable was not found.  Git submodule checks will not be executed.
+  If you have any build issues at all, start by adding git executable to the
+  PATH and rerun cmake to not see this warning again.
+Call Stack (most recent call first):
+  D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/idf.cmake:41 (include)
+  D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/project.cmake:29 (include)
+  CMakeLists.txt:6 (include)
+
+
+-- git rev-parse returned ''
+-- The C compiler identification is GNU 13.2.0
+-- The CXX compiler identification is GNU 13.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned ''
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32p4
+NOTICE: Direct dependencies have changed, solving dependencies.
+NOTICE: Using component placed at D:\Espressif1\frameworks\esp-idf-v5.3.5\examples\common_components\protocol_examples_common for dependency "protocol_examples_common", specified in C:\Users\33179\Desktop\mqtt_tcp_build\main\idf_component.yml
+.............NOTICE: Updating lock file at C:\Users\33179\Desktop\mqtt_tcp_build\dependencies.lock
+NOTICE: Processing 7 dependencies:
+NOTICE: [1/7] espressif/eppp_link (1.1.5)
+NOTICE: [2/7] espressif/esp_hosted (2.12.11)
+NOTICE: [3/7] espressif/esp_serial_slave_link (1.1.2)
+NOTICE: [4/7] espressif/esp_wifi_remote (1.6.2)
+NOTICE: [5/7] espressif/wifi_remote_over_eppp (0.3.3)
+NOTICE: [6/7] protocol_examples_common (*) (D:\Espressif1\frameworks\esp-idf-v5.3.5\examples\common_components\protocol_examples_common)
+NOTICE: [7/7] idf (5.3.5)
+-- Using new driver components (IDF >= 5.0)
+-- Project sdkconfig file C:/Users/33179/Desktop/mqtt_tcp_build/sdkconfig
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfgen\__main__.py", line 18, in <module>
+    main()
+    ~~~~^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfgen\core.py", line 646, in main
+    config = kconfiglib.Kconfig(args.kconfig, parser_version=parser_version)
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 921, in __init__
+    self()
+    ~~~~^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 935, in __call__
+    prev = self._parse_block(None, self.top_node, self.top_node)
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2798, in _parse_block
+    self._parse_block(_T_ENDMENU, node, node)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2761, in _parse_block
+    prev = self._parse_block(None, parent, prev)
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2761, in _parse_block
+    prev = self._parse_block(None, parent, prev)
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2798, in _parse_block
+    self._parse_block(_T_ENDMENU, node, node)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2798, in _parse_block
+    self._parse_block(_T_ENDMENU, node, node)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2846, in _parse_block
+    self._parse_block(_T_ENDCHOICE, node, node)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2713, in _parse_block
+    self._parse_props(node)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2910, in _parse_props
+    while self._tokenize_line():
+          ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 1995, in _tokenize_line
+    self._tokens = self._tokenize(line)
+                   ~~~~~~~~~~~~~~^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2169, in _tokenize
+    name, s, i = self._expand_name(s, i)
+                 ~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2444, in _expand_name
+    self._parse_error("macro expanded to blank string")
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 3619, in _parse_error
+    raise KconfigError(
+    ...<5 lines>...
+    )
+kconfiglib.core.KconfigError: C:/Users/33179/Desktop/mqtt_tcp_build/managed_components/espressif__esp_hosted/Kconfig:1191: error: couldn't parse 'depends on $(ESP_IDF_VERSION) >= "6.1"': macro expanded to blank string
+CMake Error at D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/kconfig.cmake:222 (message):
+  Failed to run kconfgen
+  (D:/Espressif1/python_env/idf5.3_py3.13_env/Scripts/python.exe;-m;kconfgen;--list-separator=semicolon;--kconfig;D:/Espressif1/frameworks/esp-idf-v5.3.5/Kconfig;--sdkconfig-rename;D:/Espressif1/frameworks/esp-idf-v5.3.5/sdkconfig.rename;--config;C:/Users/33179/Desktop/mqtt_tcp_build/sdkconfig;--defaults;C:/Users/33179/Desktop/mqtt_tcp_build/sdkconfig.defaults;--env-file;C:/Users/33179/Desktop/mqtt_tcp_build/build/config.env).
+  Error 1
+Call Stack (most recent call first):
+  D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/build.cmake:667 (__kconfig_generate_config)
+  D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/project.cmake:722 (idf_build_process)
+  CMakeLists.txt:7 (project)
+
+
+-- Configuring incomplete, errors occurred!
+cmake failed with exit code 1, output of the command is in the C:\Users\33179\Desktop\mqtt_tcp_build\build\log\idf_py_stderr_output_56328 and C:\Users\33179\Desktop\mqtt_tcp_build\build\log\idf_py_stdout_output_56328
+Executing action: all (aliases: build)
+Running cmake in directory C:\Users\33179\Desktop\mqtt_tcp_build\build
+Executing "cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=D:\Espressif1\python_env\idf5.3_py3.13_env\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=0 C:\Users\33179\Desktop\mqtt_tcp_build"...
+-- IDF_TARGET is not set, guessed 'esp32p4' from sdkconfig 'C:/Users/33179/Desktop/mqtt_tcp_build/sdkconfig.defaults'
+-- Could NOT find Git (missing: GIT_EXECUTABLE) 
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+CMake Warning at D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/git_submodules.cmake:4 (message):
+  Git executable was not found.  Git submodule checks will not be executed.
+  If you have any build issues at all, start by adding git executable to the
+  PATH and rerun cmake to not see this warning again.
+Call Stack (most recent call first):
+  D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/idf.cmake:41 (include)
+  D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/project.cmake:29 (include)
+  CMakeLists.txt:6 (include)
+
+
+-- git rev-parse returned ''
+-- The C compiler identification is GNU 13.2.0
+-- The CXX compiler identification is GNU 13.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned ''
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32p4
+NOTICE: Using component placed at D:\Espressif1\frameworks\esp-idf-v5.3.5\examples\common_components\protocol_examples_common for dependency "protocol_examples_common", specified in C:\Users\33179\Desktop\mqtt_tcp_build\main\idf_component.yml
+NOTICE: Processing 7 dependencies:
+NOTICE: [1/7] espressif/eppp_link (1.1.5)
+NOTICE: [2/7] espressif/esp_hosted (2.12.11)
+NOTICE: [3/7] espressif/esp_serial_slave_link (1.1.2)
+NOTICE: [4/7] espressif/esp_wifi_remote (1.6.2)
+NOTICE: [5/7] espressif/wifi_remote_over_eppp (0.3.3)
+NOTICE: [6/7] protocol_examples_common (*) (D:\Espressif1\frameworks\esp-idf-v5.3.5\examples\common_components\protocol_examples_common)
+NOTICE: [7/7] idf (5.3.5)
+-- Using new driver components (IDF >= 5.0)
+-- Project sdkconfig file C:/Users/33179/Desktop/mqtt_tcp_build/sdkconfig
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfgen\__main__.py", line 18, in <module>
+    main()
+    ~~~~^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfgen\core.py", line 646, in main
+    config = kconfiglib.Kconfig(args.kconfig, parser_version=parser_version)
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 921, in __init__
+    self()
+    ~~~~^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 935, in __call__
+    prev = self._parse_block(None, self.top_node, self.top_node)
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2798, in _parse_block
+    self._parse_block(_T_ENDMENU, node, node)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2761, in _parse_block
+    prev = self._parse_block(None, parent, prev)
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2761, in _parse_block
+    prev = self._parse_block(None, parent, prev)
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2798, in _parse_block
+    self._parse_block(_T_ENDMENU, node, node)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2798, in _parse_block
+    self._parse_block(_T_ENDMENU, node, node)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2846, in _parse_block
+    self._parse_block(_T_ENDCHOICE, node, node)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2713, in _parse_block
+    self._parse_props(node)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2910, in _parse_props
+    while self._tokenize_line():
+          ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 1995, in _tokenize_line
+    self._tokens = self._tokenize(line)
+                   ~~~~~~~~~~~~~~^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2169, in _tokenize
+    name, s, i = self._expand_name(s, i)
+                 ~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 2444, in _expand_name
+    self._parse_error("macro expanded to blank string")
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Espressif1\python_env\idf5.3_py3.13_env\Lib\site-packages\kconfiglib\core.py", line 3619, in _parse_error
+    raise KconfigError(
+    ...<5 lines>...
+    )
+kconfiglib.core.KconfigError: C:/Users/33179/Desktop/mqtt_tcp_build/managed_components/espressif__esp_hosted/Kconfig:1191: error: couldn't parse 'depends on $(ESP_IDF_VERSION) >= "6.1"': macro expanded to blank string
+CMake Error at D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/kconfig.cmake:222 (message):
+  Failed to run kconfgen
+  (D:/Espressif1/python_env/idf5.3_py3.13_env/Scripts/python.exe;-m;kconfgen;--list-separator=semicolon;--kconfig;D:/Espressif1/frameworks/esp-idf-v5.3.5/Kconfig;--sdkconfig-rename;D:/Espressif1/frameworks/esp-idf-v5.3.5/sdkconfig.rename;--config;C:/Users/33179/Desktop/mqtt_tcp_build/sdkconfig;--defaults;C:/Users/33179/Desktop/mqtt_tcp_build/sdkconfig.defaults;--env-file;C:/Users/33179/Desktop/mqtt_tcp_build/build/config.env).
+  Error 1
+Call Stack (most recent call first):
+  D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/build.cmake:667 (__kconfig_generate_config)
+  D:/Espressif1/frameworks/esp-idf-v5.3.5/tools/cmake/project.cmake:722 (idf_build_process)
+  CMakeLists.txt:7 (project)
+
+
+-- Configuring incomplete, errors occurred!
+cmake failed with exit code 1, output of the command is in the C:\Users\33179\Desktop\mqtt_tcp_build\build\log\idf_py_stderr_output_11540 and C:\Users\33179\Desktop\mqtt_tcp_build\build\log\idf_py_stdout_output_11540
+Exit: 2 

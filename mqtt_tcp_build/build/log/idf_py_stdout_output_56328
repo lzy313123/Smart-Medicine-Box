@@ -1,0 +1,34 @@
+-- Could NOT find Git (missing: GIT_EXECUTABLE) 
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- git rev-parse returned ''
+-- The C compiler identification is GNU 13.2.0
+-- The CXX compiler identification is GNU 13.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/Espressif1/tools/riscv32-esp-elf/esp-13.2.0_20250707/riscv32-esp-elf/bin/riscv32-esp-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned ''
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32p4
+NOTICE: Direct dependencies have changed, solving dependencies.
+NOTICE: Using component placed at D:\Espressif1\frameworks\esp-idf-v5.3.5\examples\common_components\protocol_examples_common for dependency "protocol_examples_common", specified in C:\Users\33179\Desktop\mqtt_tcp_build\main\idf_component.yml
+.............NOTICE: Updating lock file at C:\Users\33179\Desktop\mqtt_tcp_build\dependencies.lock
+NOTICE: Processing 7 dependencies:
+NOTICE: [1/7] espressif/eppp_link (1.1.5)
+NOTICE: [2/7] espressif/esp_hosted (2.12.11)
+NOTICE: [3/7] espressif/esp_serial_slave_link (1.1.2)
+NOTICE: [4/7] espressif/esp_wifi_remote (1.6.2)
+NOTICE: [5/7] espressif/wifi_remote_over_eppp (0.3.3)
+NOTICE: [6/7] protocol_examples_common (*) (D:\Espressif1\frameworks\esp-idf-v5.3.5\examples\common_components\protocol_examples_common)
+NOTICE: [7/7] idf (5.3.5)
+-- Using new driver components (IDF >= 5.0)
+-- Project sdkconfig file C:/Users/33179/Desktop/mqtt_tcp_build/sdkconfig
+-- Configuring incomplete, errors occurred!

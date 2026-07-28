@@ -1,0 +1,7 @@
+source "D:/Espressif1/frameworks/esp-idf-v5.3.5/components/bootloader/Kconfig.projbuild"
+source "D:/Espressif1/frameworks/esp-idf-v5.3.5/components/esp_app_format/Kconfig.projbuild"
+source "D:/Espressif1/frameworks/esp-idf-v5.3.5/components/esp_rom/Kconfig.projbuild"
+source "D:/Espressif1/frameworks/esp-idf-v5.3.5/components/esptool_py/Kconfig.projbuild"
+source "D:/Espressif1/frameworks/esp-idf-v5.3.5/components/partition_table/Kconfig.projbuild"
+source "C:/Users/33179/Desktop/mqtt_tcp_build/main/Kconfig.projbuild"
+source "D:/Espressif1/frameworks/esp-idf-v5.3.5/examples/common_components/protocol_examples_common/Kconfig.projbuild"

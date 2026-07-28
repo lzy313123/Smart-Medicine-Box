@@ -1,0 +1,60 @@
+ESP-ROM:esp32p4-eco2-20240710
+Build:Jul 10 2024
+rst:0x17 (CHIP_USB_UART_RESET),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x4ff03680
+Core1 Saved PC:0x4ff03680
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x1624
+load:0x4ff2abd0,len:0xe84
+load:0x4ff2cbd0,len:0x3248
+entry 0x4ff2abda
+[0;32mI (27) boot: ESP-IDF v5.3.5-dirty 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time Jul 17 2026 17:54:40[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v1.3[0m
+[0;32mI (31) boot: efuse block revision: v0.3[0m
+[0;32mI (35) boot.esp32p4: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32p4: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32p4: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (80) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=40020020 size=09738h ( 38712) map[0m
+[0;32mI (96) esp_image: segment 1: paddr=00019760 vaddr=30100000 size=00044h (    68) load[0m
+[0;32mI (98) esp_image: segment 2: paddr=000197ac vaddr=4ff00000 size=0686ch ( 26732) load[0m
+[0;32mI (110) esp_image: segment 3: paddr=00020020 vaddr=40000020 size=14c04h ( 84996) map[0m
+[0;32mI (125) esp_image: segment 4: paddr=00034c2c vaddr=4ff0686c size=080f8h ( 33016) load[0m
+[0;32mI (132) esp_image: segment 5: paddr=0003cd2c vaddr=4ff0e980 size=02318h (  8984) load[0m
+[0;32mI (138) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (138) boot: Disabling RNG early entropy source...[0m
+[0;32mI (152) cpu_start: Multicore app[0m
+[0;33mW (162) clk: esp_perip_clk_init() has not been implemented yet[0m
+[0;32mI (168) cpu_start: Pro cpu start user code[0m
+[0;32mI (168) cpu_start: cpu freq: 360000000 Hz[0m
+[0;32mI (168) app_init: Application information:[0m
+[0;32mI (169) app_init: Project name:     hello_world[0m
+[0;32mI (172) app_init: App version:      1[0m
+[0;32mI (176) app_init: Compile time:     Jul 17 2026 17:52:17[0m
+[0;32mI (181) app_init: ELF file SHA256:  ed88ddb81...[0m
+[0;32mI (185) app_init: ESP-IDF:          v5.3.5-dirty[0m
+[0;32mI (189) efuse_init: Min chip rev:     v0.1[0m
+[0;32mI (193) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (197) efuse_init: Chip rev:         v1.3[0m
+[0;32mI (201) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (207) heap_init: At 4FF123E0 len 00028BE0 (162 KiB): RAM[0m
+[0;32mI (213) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM[0m
+[0;32mI (218) heap_init: At 4FF40000 len 00060000 (384 KiB): RAM[0m
+[0;32mI (223) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM[0m
+[0;32mI (228) heap_init: At 30100044 len 00001FBC (7 KiB): TCM[0m
+[0;32mI (234) spi_flash: detected chip: gd[0m
+[0;32mI (237) spi_flash: flash io: dio[0m
+[0;33mW (240) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (252) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (258) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (264) main_task: Started on CPU0[0m
+[0;32mI (274) main_task: Calling app_main()[0m
+[0;32mI (274) main_task: Returned from app_main()[0m

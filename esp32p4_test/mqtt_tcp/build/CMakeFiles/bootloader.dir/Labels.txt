@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/CMakeFiles/bootloader
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/CMakeFiles/bootloader.rule
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/CMakeFiles/bootloader-complete.rule
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/Users/33179/Desktop/物联网/esp32p4_test/mqtt_tcp/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
